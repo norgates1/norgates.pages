@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8" />
+    <title>Gymnasium St.Klemens</title>
+    <style>
+        html, body {
+            margin: 0;
+            padding: 0;
+            height: 100%;
+        }
+
+        iframe {
+            border: none;
+            width: 100%;
+            height: 100%;
+            display: block;
+        }
+    </style>
+    <style>
+        /* NORGATES BUTTON CSS START */
+
+    @font-face {
+        font-family: 'JetBrains Mono';
+        src: url('../jet-brains-mono.ttf') format('truetype');
+    }
+
+    .norgates-button {
+        all: initial !important;
+
+        position: fixed !important;
+        bottom: 10px !important;
+        z-index: 2147483647 !important;
+
+        display: inline-block !important;
+        box-sizing: border-box !important;
+        margin: 0 !important;
+
+        background: black !important;
+        color: white !important;
+        text-decoration: none !important;
+
+        padding: 5px 10px !important;
+        font-size: 14px !important;
+        font-family: "JetBrains Mono", monospace !important;
+        line-height: normal !important;
+        white-space: nowrap !important;
+
+        box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2) !important;
+        transition: background 0.2s, color 0.2s !important;
+
+        cursor: default !important;
+    }
+
+    .norgates-button--left {
+        left: 10px !important;
+        cursor: pointer !important;
+    }
+
+    .norgates-button--right {
+        right: 10px !important;
+        cursor: pointer !important;
+    }
+
+    .norgates-button--middle {
+        left: 50% !important;
+        transform: translateX(-50%) !important;
+    }
+
+    .norgates-button:hover {
+        background: white !important;
+        color: black !important;
+    }
+
+    .norgates-button--middle:hover {
+        background: black !important;
+        color: white !important;
+        cursor: default !important;
+    }
+
+    /* NORGATES BUTTON CSS END */
+    </style>
+</head>
+<body>
+        <!-- NORGATES BUTTON HTML START-->
+    <div class="norgates">
+        <a href="./st-klemens-2000-07-09.html" class="norgates-button norgates-button--left">Vorherige Seite</a>
+        <span class="norgates-button norgates-button--middle">4. März 2005</span>
+        <a href="./st-klemens-2018-03-23.html" class="norgates-button norgates-button--right">Nächste Seite</a>
+    </div>
+    <!-- NORGATES BUTTON HTML END-->
+    <script>
+        (function () {
+            var el = document.currentScript.previousElementSibling;
+            if (el && el.classList.contains('norgates')) {
+                document.documentElement.appendChild(el);
+            }
+        })();
+    </script>
+    <iframe src="./st-klemens-2005-03-04-frames.html" title="Gymnasium St.Klemens (4. März 2005)"></iframe>
+</body>
+</html>
